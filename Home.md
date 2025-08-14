@@ -1,0 +1,79 @@
+このテンプレートは，2024年秋季以降の日本船舶海洋工学会の講演会論文作成を想定して，[Typst](https://typst.app)で作成しています．
+
+もちろん♡非公式♡のテンプレートですので，ご使用の際は自己責任でお願いします．
+
+このテンプレートを使ったPDFファイルの仕上がりは，[GitHub PagesのPDFファイル](https://taiga4112.github.io/jasnaoe_template_typst/main.pdf)をご確認ください．
+
+# 使用方法
+
+## 0. 執筆のためのPC環境設定
+
+## 1. ファイルを準備する
+
+### GitHubアカウントを持っていない方
+
+[トップページ](https://github.com/taiga4112/jasnaoe_template_typst)の `<>Code▼` から `Download ZIP` し，ZIPファイルを解凍して使用してください．
+
+### GitHubアカウントを持っている方
+
+[トップページ](https://github.com/taiga4112/jasnaoe_template_typst)から`use this template` で．自分用のレポジトリを生成してください
+
+おそらく特別な理由がない限り、privateレポジトリを作成すると思います。
+
+このテンプレートはデフォルトでGitHub ActionによってソースをコンパイルしPDFを作成してGitHub Pagesでローンチする設定になっています。
+(テンプレートから生成した時点では追加の設定が必要なのでGitHub Actionは失敗します)
+
+ただし、GitHub Pagesはpublicレポジトリまたは、privateレポジトリの場合はGitHub Proアカウント以上のライセンスが必要になります。
+
+以下、2つのアクションを提案しますので、どちらかを選択してください。
+
+#### GitHub Pagesで自動的にローンチする(publicレポジトリまたはProプラン以上はこちら推奨)
+
+- SettingsからPagesを開き、GitHub PagesのBuild and deploymentのsourceをGitHub Actionsにしてください
+
+#### GitHub Actionsを削除する(privateレポジトリかつFreeプランの場合はこちらのみ)
+
+例えば、以下のコマンドでレポジトリをクローンします。(HTTPSやSSHなどやり方は様々あります)
+
+```sh
+gh repo clone <your-github-accout-name>/<your-repository-name>
+```
+
+その後、以下のコマンドでmainブランチからGitHub Actionを削除します
+
+```sh
+git rm .github/workflows/gh-pages.yml
+git commit -m "remove gh-pages workflow"
+git push origin main
+```
+
+## 2. README.mdを編集する
+
+README.mdの情報を現時点でわかる範囲で書いておきます。
+GitHub上で自分のレポジトリを作成した場合には、pushも忘れずにしておきましょう
+
+## 3. 必要に応じて共著者とレポジトリを共有する
+
+## 4. 編集&コンパイルでpdfを作成する
+
+編集するファイルはmain.typです．
+
+### コンソールでコンパイルをする場合 (推奨)
+
+以下のコマンドを実行することでファイルの変更時に自動でコンパイルを行ってpdfファイルを生成してくれます。コンパイルが失敗する場合はエラーメッセージが表示されるので、該当の場所を修正しましょう。
+
+```sh
+typst watch main.typ main.pdf
+```
+
+詳しくは、[公式サイト](https://github.com/typst/typst?tab=readme-ov-file#usage)を参照ください．
+
+---
+
+# 執筆で困ったら？
+
+まずは[公式サイト](https://typst.app/docs/)で解決策を探してみましょう。
+
+また、[Issues](https://github.com/mitsuyukiLab/grad_thesis_typst/issues?q=is%3Aissue)を見ると何か関連する問い合わせと解決策があるかもしれません。
+
+自分で解決できなそうだったら、New Issueで困っていることを投稿してみましょう。
