@@ -8,6 +8,8 @@
 
 ## 0. 執筆のためのPC環境設定
 
+執筆のための環境設定サンプルは[こちら](https://github.com/taiga4112/jasnaoe_template_typst/wiki/%E7%92%B0%E5%A2%83%E8%A8%AD%E5%AE%9A)。
+
 ## 1. ファイルを準備する
 
 ### GitHubアカウントを持っていない方
